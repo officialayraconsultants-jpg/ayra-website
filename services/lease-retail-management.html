@@ -34,7 +34,8 @@ body{font-family:var(--body);background:var(--bg);color:var(--dark);overflow-x:h
 ::-webkit-scrollbar-track{background:var(--bg)}
 ::-webkit-scrollbar-thumb{background:var(--blue);border-radius:2px}
 img{max-width:100%;display:block}
-a{text-decoration:none;:inherit}
+a{text-decoration:none}
+a[onclick],a[href]{cursor:pointer}
 /* NAV */
 nav{position:fixed;top:0;left:0;right:0;z-index:500;height:76px;padding:0 60px;display:flex;align-items:center;justify-content:space-between;transition:all 0.4s}
 nav.light-nav{background:rgba(255,255,255,0.96);border-bottom:1px solid var(--border);box-shadow:0 2px 24px rgba(0,0,0,0.06)}
@@ -203,7 +204,7 @@ nav.dark-nav .ham span{background:#fff}
 .cl-seg-t{font-family:var(--serif);font-size:26px;font-weight:400;color:var(--dark);margin-bottom:20px}
 .cl-seg .cg{grid-template-columns:repeat(6,1fr);background:none}
 .cl-seg .cg-lead{grid-template-columns:repeat(4,1fr)}
-.cl-seg .cc{min-height:112px;padding:20px;box-shadow:0 0 0 1px var(--border);cursor:default}
+.cl-seg .cc{min-height:112px;padding:20px;box-shadow:0 0 0 1px var(--border)}
 .cl-seg .cc:hover{background:var(--bg2)}
 .cl-seg .cc-logo{max-height:72px;max-width:min(100%,150px)}
 .cl-seg .cg-lead .cc{min-height:132px}
