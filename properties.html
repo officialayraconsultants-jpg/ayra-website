@@ -4,7 +4,7 @@
 <meta charset="UTF-8"/>
 <base href="/"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Properties — AYRA Consultants</title>
+<title>Leasing Management — AYRA Consultants</title>
 <link rel="canonical" href="https://ayraconsultants.com/properties"/>
 <meta name="description" content="Premium commercial, residential and retail properties managed by AYRA Consultants across Karachi, Lahore and Islamabad."/>
 <link rel="icon" href="favicon.ico" sizes="any"/>
@@ -50,6 +50,7 @@ nav.dark-nav .nav-sep{background:rgba(255,255,255,0.12)}
 nav.light-nav .nav-text .b{color:var(--dark)}
 nav.dark-nav .nav-text .b{:#fff}
 .nav-text .s{font-size:7px;font-weight:500;:var(--blue2);letter-spacing:4px;text-transform:uppercase;margin-top:3px;display:block}
+.nav-links>li>a{white-space:nowrap}
 .nav-links{display:flex;gap:32px;list-style:none;align-items:center}
 .nav-links a{font-family:var(--head);font-size:11px;letter-spacing:1.5px;text-transform:uppercase;font-weight:500;transition: 0.3s;position:relative}
 nav.light-nav .nav-links a{:var(--muted)}
@@ -336,6 +337,10 @@ footer{background:var(--panel);padding:80px 60px 36px;border-top:1px solid rgba(
 .mob a:hover{color:var(--blue)}
 .ab-g{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start}
 /* RESPONSIVE */
+@media(max-width:1080px){
+.nav-links,.nav-btn{display:none}
+.ham{display:flex}
+}
 @media(max-width:1024px){
 .about-split,.sd-g{grid-template-columns:1fr}
 .svc-grid{grid-template-columns:repeat(2,1fr)}
@@ -393,7 +398,7 @@ footer{padding:56px 20px 24px}
 <a onclick="go('s-pr')">PR & Event Management</a>
 </div>
 </li>
-<li><a onclick="go('properties')">Properties</a></li>
+<li><a onclick="go('properties')">Leasing Management</a></li>
 <li><a onclick="go('clients')">Clients</a></li>
 <li><a onclick="go('contact')">Contact</a></li>
 </ul>
@@ -405,7 +410,7 @@ footer{padding:56px 20px 24px}
 <a onclick="go('home');cm()">Home</a>
 <a onclick="go('about');cm()">About</a>
 <a onclick="go('services');cm()">Services</a>
-<a onclick="go('properties');cm()">Properties</a>
+<a onclick="go('properties');cm()">Leasing Management</a>
 <a onclick="go('clients');cm()">Clients</a>
 <a onclick="go('contact');cm()">Contact</a>
 </div>
@@ -695,7 +700,7 @@ footer{padding:56px 20px 24px}
 </div></div></section></div></div>
 <!-- ══════ PROPERTIES ══════ -->
 <div id="p-properties" class="page active"><div style="padding-top:76px">
-<div class="ph"><div class="ph-img"><img loading="lazy" src="img-city.jpg" alt="Properties"/></div><div class="ph-ov"></div><div class="ph-body"><div class="bc"><a onclick="go('home')">Home</a><span class="bc-s">/</span>Properties</div><div class="ew lt">Our Portfolio</div><h1>Premium <em>Properties</em><br>& Projects</h1></div></div>
+<div class="ph"><div class="ph-img"><img loading="lazy" src="img-city.jpg" alt="Properties"/></div><div class="ph-ov"></div><div class="ph-body"><div class="bc"><a onclick="go('home')">Home</a><span class="bc-s">/</span>Leasing Management</div><div class="ew lt">Our Portfolio</div><h1>Leasing<br><em>Management</em></h1></div></div>
 <section class="props section"><div class="inner">
 <div class="prop-head"><div><div class="ew">All Properties</div><h2 class="sh">Managed <em>Properties</em></h2></div><p class="sp">Prime properties managed by AYRA Consultants across Pakistan — delivering exceptional returns.</p></div>
 <div class="pg">
@@ -896,7 +901,7 @@ footer{padding:56px 20px 24px}
 </ul></div>
 <div class="fc"><h4>Company</h4><ul>
 <li><a onclick="go('about')">About Us</a></li>
-<li><a onclick="go('properties')">Properties</a></li>
+<li><a onclick="go('properties')">Leasing Management</a></li>
 <li><a onclick="go('clients')">Our Clients</a></li>
 <li><a onclick="go('contact')">Contact</a></li>
 </ul></div>
@@ -924,7 +929,7 @@ var PAGE_META={
 's-brand':{path:'/services/branding-advertising',title:'Branding & Advertising — AYRA Consultants',desc:'Billboard OOH, TVC distribution, radio and print media buying across Karachi, Lahore, Islamabad and Quetta — integrated brand strategy that reaches everywhere.'},
 's-design':{path:'/services/design-development',title:'Design & Development — AYRA Consultants',desc:'Website design, graphic design, 4K video production and brand identity systems — design that communicates and converts.'},
 's-pr':{path:'/services/pr-event-management',title:'PR & Event Management — AYRA Consultants',desc:'Annual PR strategy, press relations, corporate events and activations — building and protecting your reputation nationwide.'},
-'properties':{path:'/properties',title:'Properties — AYRA Consultants',desc:'Premium commercial, residential and retail properties managed by AYRA Consultants across Karachi, Lahore and Islamabad.'},
+'properties':{path:'/properties',title:'Leasing Management — AYRA Consultants',desc:'Premium commercial, residential and retail properties managed by AYRA Consultants across Karachi, Lahore and Islamabad.'},
 'clients':{path:'/clients',title:'Our Clients — AYRA Consultants',desc:"200+ brands trust AYRA Consultants, including Levi's, Bahria Town, Nishat Textiles, Civil Aviation Authority and Junaid Jamshed."},
 'contact':{path:'/contact',title:'Contact Us — AYRA Consultants',desc:'Get in touch with AYRA Consultants — DHA Karachi head office, pan-Pakistan operations. Call +92-321-2421104 or send us a message.'}
 };
